@@ -1,6 +1,4 @@
-# Links and References
-
-## Flarum
+# Flarum
 
 Feddle is an extension for [Flarum](https://flarum.org/), which is a simple and flexible (also very pretty) forum platform in PHP and JavaScript. It's currently in Beta, with a very active development community.
 
@@ -16,7 +14,7 @@ Feddle is an extension for [Flarum](https://flarum.org/), which is a simple and 
 - [Flarum source code](https://github.com/flarum/)
   - [flarum/core](https://github.com/flarum/core)
 
-## Standards
+# Standards
 
 - [ActivityPub W3C Recommendation](https://www.w3.org/TR/activitypub/)
 - [Activity Streams 2.0 W3C Recommendation](https://www.w3.org/TR/activitystreams-core/)
@@ -25,7 +23,7 @@ Feddle is an extension for [Flarum](https://flarum.org/), which is a simple and 
 - [RFC 7033](https://tools.ietf.org/html/rfc7033) (Specification draft for WebFinger)
 - [DiscussionForumPosting](https://schema.org/DiscussionForumPosting) (schema.org vocabulary, **not** an official ActivityStreams extension)
 
-## Resources
+# Resources
 
 - [Official ActivityPub GitHub](https://github.com/w3c/activitypub), for discussion of the standard via the issue tracker. Also available via #social IRC on irc.w3c.org (logs at https://chat.indieweb.org/social)
 - [activitypub.rocks](https://activitypub.rocks), general information about the protocol
@@ -34,11 +32,11 @@ Feddle is an extension for [Flarum](https://flarum.org/), which is a simple and 
 - [Mastodon's ActivityPub Guide](https://blog.joinmastodon.org/2018/06/how-to-implement-a-basic-activitypub-server/) (i.e., unofficial interoperating specs -- see also Mastodon's listing under the activitypub.rocks implementation reports)
 - [the-federation.info](https://the-federation.info/), statistics about federated social media projects including ActivityPub
 
-## Other ActivityPub Projects
+# Other ActivityPub Projects
 
 These may be useful to us as references
 
-### PHP
+## PHP
 
 - General purpose libraries
   - [pterotype-project/activitypub-php](https://github.com/pterotype-project/activitypub-php) (dependency)
@@ -54,7 +52,7 @@ These may be useful to us as references
   - [Friendica](https://github.com/friendica/friendica)
   - [HubZilla](https://framagit.org/hubzilla/core), which includes a forum feature
 
-### Other langauges
+## Other langauges
 
 - [Mastodon](https://github.com/tootsuite/mastodon)
 - [Microblog.pub](https://github.com/tsileo/microblog.pub), a very lightweight ActivityPub microblogging platform
