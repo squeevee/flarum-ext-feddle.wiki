@@ -4,11 +4,12 @@
 
 Feddle is an extension for [Flarum](https://flarum.org/), which is a simple and flexible (also very pretty) forum platform in PHP and JavaScript. It's currently in Beta, with a very active development community.
 
-**(Note: Flarum recently released Beta 8, which breaks a lot of previous workflow. Up-to-date documentation is a little hard to come by)**
+**(Note: Flarum recently released Beta 8, which breaks a lot of previous workflow. Up-to-date documentation is currently a little hard to come by)**
 
 - [Installation instructions](https://flarum.org/docs/install.html)
 - [Guide for developing Flarum extensions](https://flarum.org/docs/extend/)
 - [Official support community](https://discuss.flarum.org/) (which runs on Flarum)
+  - [Thread about this project](https://discuss.flarum.org/d/18668-feddle-fediverse-integration-for-flarum)
 - [API documentation](https://api.flarum.redevs.org/)
   - [PHP Beta 8](https://api.flarum.redevs.org/php/v0.1.0-beta.8/index.html)
   - [JavaScript Beta 8](https://api.flarum.redevs.org/js/v0.1.0-beta.8/index.html)
