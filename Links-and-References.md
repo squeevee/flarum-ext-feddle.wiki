@@ -33,6 +33,8 @@ Feddle is an extension for [Flarum](https://flarum.org/), which is a simple and 
 - Installation
   - [Development guide](https://github.com/tootsuite/documentation/blob/master/Running-Mastodon/Development-guide.md)
   - [Production guide](https://github.com/tootsuite/documentation/blob/master/Running-Mastodon/Production-guide.md) (referenced by development guide)
+- Relevant open issues
+  - TODO
 
 ## Standards
 
