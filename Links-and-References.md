@@ -42,7 +42,7 @@ These may be useful to us as references
 - General purpose libraries
   - [pterotype-project/activitypub-php](https://github.com/pterotype-project/activitypub-php) (dependency)
   - [friendica/php-json-ld](https://git.friendi.ca/friendica/php-json-ld) (dependency)
-  - [landrok/activitypub](https://github.com/landrok/activitypub)
+  - [landrok/activitypub](https://github.com/landrok/activitypub) ([see also](https://github.com/pterotype-project/activitypub-php/issues/1#issuecomment-454494175))
   - [dansup/php-activitypub](https://github.com/dansup/php-activitypub)
 - ActivityPub plugins/extensions for existing platforms
   - [ActivityPub Plugin for GNU Social](https://git.gnu.io/dansup/ActivityPub/tree/dev)
